@@ -430,15 +430,15 @@
       </div>
 
       <!-- Supported Platforms Strip -->
-      <div class="mt-12 pt-6 border-t border-slate-200/80 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-500">
+      <div class="mt-12 pt-6 border-t border-slate-200/80 flex flex-wrap items-center justify-between gap-3 text-[15px] text-slate-500">
         <span class="font-bold text-slate-700">주요 정산·신고 지원 플랫폼</span>
         <div class="flex flex-wrap gap-2">
-          <span class="px-3 py-1 rounded-full bg-white border border-slate-200 font-medium text-slate-700">배민커넥트비즈</span>
-          <span class="px-3 py-1 rounded-full bg-white border border-slate-200 font-medium text-slate-700">쿠팡이츠플러스</span>
-          <span class="px-3 py-1 rounded-full bg-white border border-slate-200 font-medium text-slate-700">생각대로</span>
-          <span class="px-3 py-1 rounded-full bg-white border border-slate-200 font-medium text-slate-700">바로고</span>
-          <span class="px-3 py-1 rounded-full bg-white border border-slate-200 font-medium text-slate-700">부릉</span>
-          <span class="px-3 py-1 rounded-full bg-white border border-slate-200 font-medium text-slate-700">만나플러스·지역대행</span>
+          <span class="px-3.5 py-1.5 rounded-full bg-white border border-slate-200 font-medium text-slate-700">배민커넥트비즈</span>
+          <span class="px-3.5 py-1.5 rounded-full bg-white border border-slate-200 font-medium text-slate-700">쿠팡이츠플러스</span>
+          <span class="px-3.5 py-1.5 rounded-full bg-white border border-slate-200 font-medium text-slate-700">생각대로</span>
+          <span class="px-3.5 py-1.5 rounded-full bg-white border border-slate-200 font-medium text-slate-700">바로고</span>
+          <span class="px-3.5 py-1.5 rounded-full bg-white border border-slate-200 font-medium text-slate-700">부릉</span>
+          <span class="px-3.5 py-1.5 rounded-full bg-white border border-slate-200 font-medium text-slate-700">만나플러스·지역대행</span>
         </div>
       </div>
     </div>
@@ -678,9 +678,9 @@
         </div>
 
         <div class="flex flex-wrap gap-2">
-          <button type="button" data-svc-filter="all" class="svc-filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-navy-900 text-white transition">전체 (6)</button>
-          <button type="button" data-svc-filter="agency" class="svc-filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-white text-slate-600 border border-slate-200 hover:border-cobalt-500 transition">지사 전담</button>
-          <button type="button" data-svc-filter="rider" class="svc-filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-white text-slate-600 border border-slate-200 hover:border-cobalt-500 transition">라이더 전담</button>
+          <button type="button" data-svc-filter="all" class="svc-filter-btn px-5 py-2.5 rounded-xl text-[16px] font-bold bg-navy-900 text-white transition">전체 (6)</button>
+          <button type="button" data-svc-filter="agency" class="svc-filter-btn px-5 py-2.5 rounded-xl text-[16px] font-bold bg-white text-slate-600 border border-slate-200 hover:border-cobalt-500 transition">지사 전담</button>
+          <button type="button" data-svc-filter="rider" class="svc-filter-btn px-5 py-2.5 rounded-xl text-[16px] font-bold bg-white text-slate-600 border border-slate-200 hover:border-cobalt-500 transition">라이더 전담</button>
         </div>
       </div>
 
@@ -707,7 +707,7 @@
             <p class="mt-2 text-sm text-slate-600">지사 대표님과 라이더님이 가장 자주 묻는 12가지 비용 항목의 경비 인정 여부와 필수 증빙을 바로 확인하세요.</p>
           </div>
           <div class="flex flex-wrap items-center gap-2">
-            <input id="expenseSearch" type="text" placeholder="예: 미션비, 리스, 유류비, 과태료..." class="px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-cobalt-600 w-56" />
+            <input id="expenseSearch" type="text" placeholder="예: 미션비, 리스, 유류비, 과태료..." class="px-3.5 py-2 rounded-xl border border-cobalt-300 text-sm text-cobalt-700 placeholder:text-cobalt-600 font-medium focus:outline-none focus:border-cobalt-600 w-60" />
           </div>
         </div>
 
@@ -1509,8 +1509,8 @@
         document.querySelectorAll('.svc-filter-btn').forEach(b => {
           const active = b.dataset.svcFilter === f;
           b.className = active
-            ? 'svc-filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-navy-900 text-white transition'
-            : 'svc-filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-white text-slate-600 border border-slate-200 hover:border-cobalt-500 transition';
+            ? 'svc-filter-btn px-5 py-2.5 rounded-xl text-[16px] font-bold bg-navy-900 text-white transition'
+            : 'svc-filter-btn px-5 py-2.5 rounded-xl text-[16px] font-bold bg-white text-slate-600 border border-slate-200 hover:border-cobalt-500 transition';
         });
       });
     });
