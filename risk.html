@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>배달대행 불법 PG·인건비 무신고 리스크 및 세무조사 대응 | 기세세무회계</title>
-  <meta name="description" content="미등록 불법 PG 단말기 탈세, 3.3% 인건비 무신고, 정산금 미지급·허위 인건비, 매출 귀속 착오 등 배달대행 업종 리스크와 세무조사 대응." />
+  <meta name="description" content="미등록 불법 PG 단말기 탈세, 2.2% 인건비 무신고, 정산금 미지급·허위 인건비, 매출 귀속 착오 등 배달대행 업종 리스크와 세무조사 대응." />
   <meta property="og:url" content="https://rider.forcetax.co.kr/risk" />
   <meta property="og:title" content="배달대행 불법 PG·인건비 무신고 리스크 및 세무조사 대응 | 기세세무회계" />
-  <meta property="og:description" content="미등록 불법 PG 단말기 탈세, 3.3% 인건비 무신고, 정산금 미지급·허위 인건비, 매출 귀속 착오 등 배달대행 업종 리스크와 세무조사 대응." />
+  <meta property="og:description" content="미등록 불법 PG 단말기 탈세, 2.2% 인건비 무신고, 정산금 미지급·허위 인건비, 매출 귀속 착오 등 배달대행 업종 리스크와 세무조사 대응." />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://rider.forcetax.co.kr/og-logo.jpg" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
@@ -143,7 +143,7 @@
         </div>
         <div class="card-hover rounded-3xl border border-red-200 bg-red-50/30 p-7">
           <span class="inline-block px-3 py-1 rounded-full bg-red-600 text-white text-xs font-bold mb-3">RISK 02 · 경비 부인</span>
-          <h3 class="text-xl font-extrabold text-navy-900 mb-2">3.3% 인건비 무신고 · 간이지급명세서 누락</h3>
+          <h3 class="text-xl font-extrabold text-navy-900 mb-2">2.2% 인건비 무신고 · 간이지급명세서 누락</h3>
           <p class="text-sm text-slate-700 leading-relaxed mb-3">라이더에게 지급한 배달료·미션비를 원천세 신고 없이 현금이나 계좌로만 이체하면 지사의 인건비 경비 인정이 막히고, 매월 간이지급명세서 미제출 가산세까지 누적됩니다.</p>
           <div class="text-xs font-bold text-red-700">대응: 지급 기준표·계좌이체 증빙 정비 및 기한후/수정 원천세 신고</div>
         </div>
@@ -239,7 +239,7 @@
               <textarea id="consultMessage" rows="3" placeholder="현재 운영 중인 플랫폼, 라이더 수 또는 궁금하신 세무 내용을 편하게 적어주세요." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-cobalt-600"></textarea>
             </div>
             <label class="flex items-center gap-2 text-xs text-slate-600 cursor-pointer">
-              <input id="privacyAgree" type="checkbox" checked required class="rounded text-cobalt-600" />
+              <input id="privacyAgree" type="checkbox" required class="rounded text-cobalt-600" />
               <span>상담 답변을 위한 개인정보 수집·이용에 동의합니다.</span>
             </label>
             <button id="consultSubmitBtn" type="submit" class="btn-lift btn-shine w-full py-3.5 rounded-xl bg-navy-900 text-white font-extrabold text-sm sm:text-base hover:bg-navy-800 transition">
@@ -383,7 +383,7 @@
           document.getElementById('confirmSummary').textContent = `${name}님 (${userType} · ${topic})의 상담 신청이 정상 등록되었습니다.`;
           document.getElementById('confirmNotice').textContent = '기세세무회계(forcetax00@gmail.com)로 즉시 전달되었습니다. 확인 후 영업시간 기준 빠르게 연락드리겠습니다.';
           consultForm.reset();
-          document.getElementById('privacyAgree').checked = true;
+          document.getElementById('privacyAgree').checked = false;
           consultSubmitBtn.disabled = false;
           consultSubmitBtn.textContent = orig;
           confirmModal.classList.remove('hidden');
